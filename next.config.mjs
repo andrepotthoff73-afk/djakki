@@ -4,7 +4,8 @@ const nextConfig = {
     // Bilder von djakki.de werden von next/image verkleinert und als AVIF/WebP ausgeliefert
     formats: ['image/avif', 'image/webp'],
     remotePatterns: [
-      { protocol: 'https', hostname: 'www.djakki.de', pathname: '/bilder/**' },
+      // Alle Bilder der Seite liegen im GitHub-Repository unter bilder/ (siehe lib/images.ts)
+      { protocol: 'https', hostname: 'raw.githubusercontent.com', pathname: '/andrepotthoff73-afk/djakki/main/bilder/**' },
       // Flyer aus dem Adminbereich liegen im Vercel-Blob-Speicher
       { protocol: 'https', hostname: '*.public.blob.vercel-storage.com', pathname: '/events/**' },
       // Vorschaubilder der verlinkten WAZ-Artikel (Pressestimmen)

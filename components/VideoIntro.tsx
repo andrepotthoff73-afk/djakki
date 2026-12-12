@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { INTRO_SEEN_KEY, comfortAllowed } from '@/lib/consent'
 import { TRACK_FPS, track } from '@/lib/introTrack'
+import { img } from '@/lib/images'
 
 // Video-Intro: Blick über Akkis Schulter, die Kamera fährt auf die Platte, bis das Logo das Bild fast füllt.
 // Auf dem Label im Video liegt die ganze Zeit das echte Logo und dreht sich mit 33 Umdrehungen pro Minute –
@@ -18,7 +19,7 @@ const COVER = 1.04 // Logo minimal größer als das Video-Label, damit dessen Ra
 const RPM_DEG = 200 // 33⅓ Umdrehungen pro Minute in Grad pro Sekunde
 const LOAD_TIMEOUT = 4000 // spätestens dann startet das Video, auch wenn es noch lädt
 
-// Das Video-Label ist dunkler beleuchtet als die Logo-Datei: Eine gedämpfte Fassung (public/intro/label-dim.png)
+// Das Video-Label ist dunkler beleuchtet als die Logo-Datei: Eine gedämpfte Fassung (bilder/intro/label-dim.png)
 // liegt im Video auf dem Label, im Flug blendet die echte Fassung (label.png) darüber. Beide sind fertige Bilder
 // mit weißem Grund und rundem Rand – keine CSS-Filter, Verläufe oder Masken, die Firefox bei jeder Größenänderung
 // neu berechnen müsste. Pro Bild ändern sich nur transform und opacity.
@@ -352,7 +353,7 @@ export default function VideoIntro() {
           ref={video}
           className="h-full w-full object-cover"
           src="/intro/dj-akki-intro.mp4"
-          poster="/intro/dj-akki-intro.jpg"
+          poster={img('intro/dj-akki-intro.jpg')}
           muted
           playsInline
           preload="none"
@@ -368,11 +369,11 @@ export default function VideoIntro() {
       <div ref={disc} className="intro-disc absolute left-0 top-0" style={{ width: BASE, height: BASE }}>
         <div ref={spinner} className="absolute inset-0">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img ref={vinyl} src="/intro/vinyl.webp" alt="" className="absolute inset-0 h-full w-full" style={{ opacity: 0 }} />
+          <img ref={vinyl} src={img('intro/vinyl.webp')} alt="" className="absolute inset-0 h-full w-full" style={{ opacity: 0 }} />
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/intro/label-dim.png" alt="" className="absolute" style={labelBox} />
+          <img src={img('intro/label-dim.png')} alt="" className="absolute" style={labelBox} />
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img ref={labelTrue} src="/intro/label.png" alt="" className="absolute" style={{ ...labelBox, opacity: 0 }} />
+          <img ref={labelTrue} src={img('intro/label.png')} alt="" className="absolute" style={{ ...labelBox, opacity: 0 }} />
         </div>
       </div>
     </div>

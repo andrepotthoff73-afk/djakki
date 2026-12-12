@@ -3,6 +3,7 @@ import { listEvents, today, type EventEntry } from '@/lib/eventStore'
 import { logout, removeEvent, removePastEvents } from './actions'
 import ConfirmButton from './ConfirmButton'
 import EventForm from './EventForm'
+import { LOGO } from '@/lib/images'
 
 export const dynamic = 'force-dynamic'
 
@@ -39,7 +40,7 @@ export default async function Admin() {
       <header className="flex flex-wrap items-center justify-between gap-4">
         <div className="flex items-center gap-3">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/logo/dj-akki-friends.png" alt="" width={44} height={44} className="h-[44px] w-[44px] rounded-full bg-paper" />
+          <img src={LOGO} alt="" width={44} height={44} className="h-[44px] w-[44px] rounded-full bg-paper" />
           <h1 className="text-3xl">Termine verwalten</h1>
         </div>
         <div className="flex items-center gap-4">

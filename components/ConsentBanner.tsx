@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react'
 import { OPEN_CONSENT_EVENT, readConsent, saveConsent } from '@/lib/consent'
+import { LOGO } from '@/lib/images'
 
 // Privatsphäre-Einblendung im Stil eines dunklen Dialogs in der Bildmitte. Erscheint beim ersten Besuch,
 // sobald das Video-Intro vorbei ist, und lässt sich über „Privatsphäre-Einstellungen“ im Footer wieder öffnen.
@@ -72,7 +73,7 @@ export default function ConsentBanner() {
       >
         <div className="flex items-center justify-center gap-4 border-b border-ink-2 px-5 py-4">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/logo/dj-akki-friends.png" alt="" width={48} height={48} className="h-[48px] w-[48px] rounded-full bg-paper" />
+          <img src={LOGO} alt="" width={48} height={48} className="h-[48px] w-[48px] rounded-full bg-paper" />
           <h2 id="consent-title" className="text-2xl normal-case">
             Privatsphäre-Einstellungen
           </h2>

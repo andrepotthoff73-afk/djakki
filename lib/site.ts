@@ -1,4 +1,5 @@
 import data from '@/site-analysis.json'
+import { img } from '@/lib/images'
 
 // Zentrale Inhaltsquelle: alles kommt aus der Analyse von djakki.de
 export const site = data
@@ -97,25 +98,24 @@ export const nav = [
   { href: '#faq', label: 'FAQ' },
 ]
 
-// Echte Fotos von der alten djakki.de, lokal in public/fotos gesichert,
-// seit die Domain auf die neue Seite zeigt, mit Bildunterschrift und Seitenverhältnis
+// Echte Fotos von der alten djakki.de, gesichert im Repository unter bilder/fotos, mit Bildunterschrift und Seitenverhältnis
 export const photos = {
-  portrait: { src: '/fotos/portrait.webp', alt: 'DJ Akki am Pult bei der Plastique Revival' },
-  crate: { src: '/fotos/crate.webp', alt: 'DJ Akki sucht Platten aus seiner Vinylkiste' },
-  phone: { src: '/fotos/bolero-telefon.webp', alt: 'DJ Akki am Telefon hinter dem Pult im Bolero' },
-  decks: { src: '/fotos/decks.webp', alt: 'DJ Akki von hinten an den Plattenspielern, darüber die Lichttraverse' },
-  // Im Seitenrot vorab eingefärbt (public/hero), damit kein Filter im Browser nötig ist
-  crowd: { src: '/hero/tanzflaeche-rot.webp', alt: 'Volle Tanzfläche, vom DJ-Pult aus gesehen' },
-  party: { src: '/fotos/altweiber-bolero.webp', alt: 'Feiernde Gäste an Altweiber im Bolero' },
-  plastique: { src: '/fotos/plastique-revival.webp', alt: 'DJ Akki am Pult bei der Club Plastique Revival' },
-  rosenmontag: { src: '/fotos/rosenmontag.webp', alt: 'DJ Akki im roten Sakko an Rosenmontag' },
-  summer: { src: '/fotos/summer-night-lounge.webp', alt: 'Bühne und Lichtshow der Summer Night Lounge' },
+  portrait: { src: img('fotos/portrait.webp'), alt: 'DJ Akki am Pult bei der Plastique Revival' },
+  crate: { src: img('fotos/crate.webp'), alt: 'DJ Akki sucht Platten aus seiner Vinylkiste' },
+  phone: { src: img('fotos/bolero-telefon.webp'), alt: 'DJ Akki am Telefon hinter dem Pult im Bolero' },
+  decks: { src: img('fotos/decks.webp'), alt: 'DJ Akki von hinten an den Plattenspielern, darüber die Lichttraverse' },
+  // Im Seitenrot vorab eingefärbt (bilder/hero), damit kein Filter im Browser nötig ist
+  crowd: { src: img('hero/tanzflaeche-rot.webp'), alt: 'Volle Tanzfläche, vom DJ-Pult aus gesehen' },
+  party: { src: img('fotos/altweiber-bolero.webp'), alt: 'Feiernde Gäste an Altweiber im Bolero' },
+  plastique: { src: img('fotos/plastique-revival.webp'), alt: 'DJ Akki am Pult bei der Club Plastique Revival' },
+  rosenmontag: { src: img('fotos/rosenmontag.webp'), alt: 'DJ Akki im roten Sakko an Rosenmontag' },
+  summer: { src: img('fotos/summer-night-lounge.webp'), alt: 'Bühne und Lichtshow der Summer Night Lounge' },
 }
 
 // Orte, an denen Akki aufgelegt hat – jedes Foto nur einmal auf der Seite
 export const venues = [
-  { src: '/fotos/villa-rheinperle.webp', caption: 'Villa Rheinperle' },
-  { src: '/fotos/bolero-terrasse.webp', caption: 'Bolero, Terrasse' },
-  { src: '/fotos/dj-akki-vs-dj-kosmonova.webp', caption: 'DJ Akki vs. DJ Kosmonova' },
-  { src: '/fotos/summer-night-lounge-3.webp', caption: 'Summer Night Lounge' },
+  { src: img('fotos/villa-rheinperle.webp'), caption: 'Villa Rheinperle' },
+  { src: img('fotos/bolero-terrasse.webp'), caption: 'Bolero, Terrasse' },
+  { src: img('fotos/dj-akki-vs-dj-kosmonova.webp'), caption: 'DJ Akki vs. DJ Kosmonova' },
+  { src: img('fotos/summer-night-lounge-3.webp'), caption: 'Summer Night Lounge' },
 ]

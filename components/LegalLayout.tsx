@@ -1,4 +1,5 @@
 import PrivacySettingsButton from '@/components/PrivacySettingsButton'
+import { LOGO } from '@/lib/images'
 
 // Gemeinsamer Rahmen für Impressum und Datenschutz: schlichte Kopfzeile mit Weg zurück, Text in Lesebreite
 export default function LegalLayout({ title, children }: { title: string; children: React.ReactNode }) {
@@ -7,7 +8,7 @@ export default function LegalLayout({ title, children }: { title: string; childr
       <header className="container-page flex h-header items-center justify-between gap-5">
         <a href="/" className="flex items-center gap-3 font-display text-xl font-semibold uppercase leading-none">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/logo/dj-akki-friends.png" alt="" width={44} height={44} className="h-[44px] w-[44px] rounded-full bg-paper" />
+          <img src={LOGO} alt="" width={44} height={44} className="h-[44px] w-[44px] rounded-full bg-paper" />
           DJ Akki
         </a>
         <a href="/" className="link">
